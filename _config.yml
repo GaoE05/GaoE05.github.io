@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Yi Gao"
-description              : "Yi Gao — robot learning, contact-rich manipulation, and humanoid compliance."
+description              : "Yi Gao — robot learning, force-aware humanoid whole-body control, and physical interaction."
 repository               : "GaoE05/GaoE05.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yi Gao (高熠)"
   avatar           : "/images/profile-20261008-v2.jpg"
-  bio              : "Robot learning · Physical interaction"
+  bio              : "Robot learning · Humanoid physical interaction"
   location         :
   employer         :
   pubmed           : 
   googlescholar    :
-  email            : "gaoe05@qq.com"
+  email            : "gaoyi@udel.edu"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :

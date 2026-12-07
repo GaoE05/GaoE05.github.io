@@ -3,80 +3,104 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yi Gao — Curriculum Vitae — 8 October 2026</title>
+<title>Yi Gao — Curriculum Vitae</title>
 <style>
-  @page { size: A4; margin: 14mm 16mm; }
+  @page { size: A4; margin: 10.5mm 13.5mm; }
   * { box-sizing: border-box; }
-  body { color: #18232d; font-family: "Times New Roman", Times, serif; font-size: 10.4pt; line-height: 1.24; margin: 0 auto; max-width: 178mm; }
-  header { text-align: center; margin-bottom: 10pt; }
-  h1 { font-size: 25pt; margin: 0 0 3pt; font-weight: 700; }
-  header p { margin: 3pt 0; }
-  h2 { font-size: 12pt; color: #183e56; border-bottom: 0.6pt solid #79909e; margin: 11pt 0 6pt; padding-bottom: 2pt; letter-spacing: .25pt; }
-  h3 { font-size: 10.6pt; margin: 0; }
+  body { color: #18232d; font-family: "Times New Roman", Times, serif; font-size: 9.5pt; line-height: 1.2; margin: 0 auto; max-width: 183mm; }
+  header { text-align: center; margin-bottom: 6pt; }
+  h1 { font-size: 21pt; margin: 0 0 2pt; font-weight: 700; letter-spacing: .3pt; }
+  header p { margin: 1.8pt 0; }
+  h2 { font-size: 10.5pt; color: #183e56; border-bottom: 0.65pt solid #79909e; margin: 7.5pt 0 4pt; padding-bottom: 1.2pt; letter-spacing: .25pt; text-transform: uppercase; }
+  h3 { font-size: 9.7pt; margin: 0; }
   a { color: #204e71; text-decoration: none; }
-  p { margin: 3pt 0; }
-  ul { margin: 4pt 0 8pt; padding-left: 14pt; }
-  li { margin: 3pt 0; }
-  .row { display: flex; justify-content: space-between; gap: 12pt; align-items: baseline; }
-  .date { white-space: nowrap; font-size: 9.7pt; }
-  .sub { color: #3d4b55; font-style: italic; }
-  .small { font-size: 9.8pt; }
-  .entry { break-inside: avoid; }
-  @media screen { body { padding: 32px 8px; } }
+  p { margin: 1.8pt 0; }
+  ul { margin: 2pt 0 4.5pt; padding-left: 12.5pt; }
+  li { margin: 1.6pt 0; }
+  .row { display: flex; justify-content: space-between; gap: 10pt; align-items: baseline; }
+  .date { white-space: nowrap; font-size: 9pt; color: #2d3c47; }
+  .sub { color: #3d4b55; font-style: italic; font-size: 9.2pt; }
+  .small { font-size: 9.1pt; }
+  .entry { break-inside: avoid; margin-bottom: 3.5pt; }
+  .pub-list { margin: 2pt 0 3.5pt; padding-left: 12.5pt; }
+  .pub-list li { margin: 1.8pt 0; }
+  @media screen { body { padding: 24px 8px; } }
 </style>
 </head>
 <body>
 <header>
   <h1>Yi Gao</h1>
-  <p>Robot Learning · Contact-Rich Manipulation · Humanoid Compliance</p>
-  <p class="small"><a href="mailto:gaoe05@qq.com">gaoe05@qq.com</a> &nbsp;|&nbsp; <a href="https://GaoE05.github.io">GaoE05.github.io</a> &nbsp;|&nbsp; <a href="https://github.com/GaoE05">github.com/GaoE05</a> &nbsp;|&nbsp; <a href="https://www.xiaohongshu.com/user/profile/602392d40000000001006528">Reading notes (Xiaohongshu)</a></p>
-<p class="small">Available immediately for remote research collaboration: 30 hours/week</p>
+  <p>Robot Learning · Force-Aware Humanoid Control · Contact-Rich Physical Interaction</p>
+  <p class="small">
+    <a href="mailto:gaoyi@udel.edu">gaoyi@udel.edu</a> &nbsp;|&nbsp;
+    <a href="https://GaoE05.github.io">GaoE05.github.io</a> &nbsp;|&nbsp;
+    <a href="https://github.com/GaoE05">github.com/GaoE05</a>
+  </p>
+  <p class="small">Seeking Summer 2027 Research Internship (On-Site / Remote) · Applying for Fall 2028 Robotics / CS PhD</p>
 </header>
+
 <section>
   <h2>Education</h2>
-  <div class="row"><h3><a href="https://www.udel.edu/">University of Delaware</a></h3><span class="date">Sep 2024 - Jun 2028 (expected)</span></div>
-  <p><strong><a href="https://www.swufe.edu.cn/">Southwestern University of Finance and Economics</a></strong></p>
-  <p class="small"><a href="https://dids.swufe.edu.cn/EN/Home.htm">SWUFE-UD Institute of Data Science</a> · China-based dual-degree program</p>
-  <p><strong>B.S. in Information Systems</strong> · GPA: <strong>87.7/100</strong></p>
+  <div class="row">
+    <h3><a href="https://www.udel.edu/">University of Delaware</a> &amp; <a href="https://www.swufe.edu.cn/">Southwestern University of Finance and Economics</a></h3>
+    <span class="date">Sep 2024 – Jun 2028 (expected)</span>
+  </div>
+  <p class="small"><a href="https://dids.swufe.edu.cn/EN/Home.htm">SWUFE-UD Institute of Data Science</a> · China-based dual-degree (English-medium) · <strong>B.S. in Information Systems</strong> · GPA: <strong>87.7/100</strong></p>
+  <p class="small"><strong>Selected Coursework:</strong> Robot Perception (97), Machine Learning (97), Optimization Theory (94), Math Foundations of AI (92), Python Programming (99), Numerical Models &amp; Applications (in progress)</p>
 </section>
+
+<section>
+  <h2>Manuscripts &amp; Preprints</h2>
+  <ul class="pub-list">
+    <li><strong>ForceBFM: Reward-Conditioned Interaction Atop Frozen Humanoid Foundation Models.</strong> <strong>Yi Gao</strong> (First Author). <em>Under Review, 2026</em>.</li>
+    <li><strong>FoRMT: Single-Stage Force-Responsive Compliance Learning for General Humanoid Motion Tracking.</strong> <strong>Yi Gao*</strong> (Co-First Author). <em>Manuscript / Under Review, 2026</em>. (<a href="https://gaoe05.github.io/#demos">Real-G1 Demos</a>)</li>
+  </ul>
+</section>
+
 <section>
   <h2>Research Experience</h2>
+
   <div class="entry">
-    <div class="row"><h3><a href="https://symbiosis-robotics.com/research/dpc/en/">SymBiosis Robotics</a></h3><span class="date">May 2026 - Present</span></div>
-    <p class="sub">Research Intern; ongoing remote collaboration · Advisor: <a href="https://dingpx.github.io/">Pengxiang Ding</a></p>
-    <p><strong><a href="https://gaoe05.github.io/#demos">SoftSONIC: Residual Learning for Humanoid Compliance</a></strong></p>
+    <div class="row"><h3>ForceBFM: Post-Training Physical Interaction Atop Frozen Humanoid BFMs</h3><span class="date">Oct 2026 – Present</span></div>
+    <p class="sub">First Author · Collaborative Robotics Research</p>
     <ul>
-      <li><strong>Independently led SoftSONIC</strong> from method design and data generation to RL experiments and deployment validation, with research guidance from senior collaborators. Studied lightweight compliance adaptation of an existing humanoid motion prior.</li>
-      <li>Developed a bounded <strong>64-D latent residual</strong> over the frozen SONIC encoder and decoder; trained it with PPO and SoftMimic-inspired compliant references. The deployed actor uses proprioceptive/action history without explicit external-force measurements.</li>
-      <li>Trained and evaluated a <strong>shared residual policy on 32 training motions in simulation</strong>, using paired perturbations and no-force tests; compared joint-space residuals, nominal-token conditioning, and reward variants to study compliance, motion preservation, and transfer.</li>
-      <li>Implemented and validated a <strong>50 Hz C++/TensorRT deployment</strong> based on official SONIC. Observed qualitative yielding under manual pulls on a <strong>Unitree G1</strong> during standing, walking, and selected motion replays, including a backward-walking reference excluded from residual-policy training. Observations remain preliminary; response strength varies across motions.</li>
+      <li>Froze pretrained <strong>BFM-Zero (&pi;<sub>0</sub>)</strong> and trained a lightweight unsupervised Forward–Backward (FB) interaction adapter (+2.3% params) factorized into <strong>9-basis motion-latent steering</strong> (stepping) and <strong>rank-32 activation modulation with idle bypass</strong> (local compliance), projecting novel or composed post-training rewards in <strong>0.06 ms</strong> without policy updates.</li>
+      <li>In zero-shot PhysX-to-MuJoCo tests on Unitree G1 (3 seeds), reward composition cuts wrist spring force by <strong>34.4%</strong>, transfers zero-shot to unseen elbows (<strong>+23.4%</strong>), and separates following from bracing across all 360&deg; headings in <strong>3/3 seeds</strong> (vs. 1/3 fixed-mode baseline); isolated linear decodability bottlenecks and falsified nominal safety-critic overload generalization via ablations.</li>
+      <li>Distilled a 0.40 s causal CNN bridge from proprioception and joint PD torques via DAgger without external F/T sensors, recovering <strong>82% of oracle unseen-elbow performance</strong> with &lt;10% unloaded drift under &le;20 ms observation lag.</li>
     </ul>
   </div>
+
   <div class="entry">
-    <div class="row"><h3>Lenovo Robotics Research Institute (Shanghai)</h3><span class="date">Jul 2025 - Dec 2025</span></div>
+    <div class="row"><h3><a href="https://symbiosis-robotics.com/research/dpc/en/">SymBiosis Robotics</a> — FoRMT (formerly SoftSONIC)</h3><span class="date">May 2026 – Present</span></div>
+    <p class="sub">Research Intern (On-Site &amp; Remote) · Advisor: <a href="https://dingpx.github.io/">Pengxiang Ding</a> · Co-First Author</p>
+    <ul>
+      <li>Initiated <strong>SoftSONIC</strong> and co-led its scaling into <strong>FoRMT</strong>: kept pretrained NVIDIA <strong>SONIC</strong> encoder, FSQ, and control decoder 100% frozen, attaching a zero-initialized <strong>64-D post-FSQ token residual</strong> with scratch proprioceptive/torque wrist-force estimation and pelvis-frame compliant wrist-target prediction (zero wrist F/T sensors).</li>
+      <li>Built SoftMimic-style whole-body IK compliant references over <strong>9,317 BONES-SEED motions</strong> and single-stage differentiable force-conditioned world-model rollouts (6-DoF virtual springs + predicted motor-torque feedback, no teacher–student distillation). Zero-shot MuJoCo tests achieve <strong>&gt;3&times; arm yield</strong> with half the pelvis drag of SONIC at 25 N, <strong>63.9% survival at 80 N</strong> (vs. 33.3% two-stage), <strong>55–90% kinesthetic guiding</strong>, <strong>3.7–5.3&times; lower jitter</strong>, and <strong>&minus;31.2% rigid-contact impulse</strong>.</li>
+      <li>Implemented and deployed a <strong>50 Hz C++/TensorRT</strong> controller on a physical <strong>Unitree G1</strong> with synchronized motor-torque telemetry, demonstrating oscillation-free bilateral yielding (<strong>274 mm / 341 mm</strong> deflection, &lt;1.5% energy &gt;3 Hz, &lt;13 mm post-release settle) across standing, walking, door-opening, and unseen backward walking (<a href="https://gaoe05.github.io/#demos">videos</a>).</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="row"><h3>Lenovo Robotics Research Institute (Shanghai)</h3><span class="date">Jul 2025 – Dec 2025</span></div>
     <p class="sub">Research Intern · Solution &amp; Development Center</p>
     <ul>
-      <li>Developed a context-grounded robot agent prototype for industrial patrol, integrating visual perception, location/time-specific safety rules, and action protocols into a traceable decision pipeline.</li>
-      <li>Collected and organized <strong>200+ real-world video clips</strong> using a DEEPRobotics X30 quadruped; built a structured annotation and VLM evaluation workflow comparing QwenVL and GLM-family models.</li>
-      <li>Drafted <em>CE4Patrol: Multi-Layer Context Reasoning for Industrial Anomaly Inspection</em> (manuscript; Yi Gao, et al.).</li>
+      <li>Built a context-grounded robot agent prototype for quadruped industrial patrol, integrating visual perception, spatio-temporal safety rules, and executable action protocols into a traceable decision pipeline.</li>
+      <li>Collected and annotated <strong>200+ real-world video clips</strong> on a <strong>DEEPRobotics X30</strong> quadruped; built a structured VLM evaluation workflow comparing QwenVL and GLM-family models.</li>
     </ul>
   </div>
 </section>
-<section>
-  <h2>Selected Technical Project</h2>
-  <div class="row"><h3>VLA Inference for Retail Mobile Manipulation</h3><span class="date">Mar 2026 - Apr 2026</span></div>
-  <p>Reproduced a <strong>RoboBenchMart</strong> VLA inference pipeline in ManiSkill for retail mobile manipulation. Set up assets, scene generation, model serving, and evaluation-client integration for pick-and-place and open/close tasks.</p>
-</section>
+
 <section>
   <h2>Technical Skills</h2>
-  <p><strong>Programming &amp; tools:</strong> Python, C++, PyTorch, Git, Linux, Docker, TensorRT</p>
-  <p><strong>Simulation:</strong> Isaac Lab / Isaac Sim, MuJoCo, ManiSkill, PyBullet</p>
-  <p><strong>Methods:</strong> PPO, residual policy learning, motion tracking, imitation learning, experimental diagnostics</p>
+  <p><strong>Programming &amp; Deployment:</strong> Python, C++, PyTorch, TensorRT, ONNX, Git, Linux, Docker</p>
+  <p><strong>Simulation &amp; Hardware:</strong> Isaac Lab / Isaac Gym, MuJoCo, ManiSkill, Unitree G1 Humanoid, DEEPRobotics X30 Quadruped</p>
+  <p><strong>Research Methods:</strong> Humanoid Whole-Body Control, Behavioral Foundation Models (Unsupervised FB RL), Differentiable World Models, PPO, Residual Policy Learning, Sensorless Force Estimation, DAgger</p>
 </section>
+
 <section>
   <h2>Honors &amp; Languages</h2>
-  <p>Meritorious Winner, Mathematical Contest in Modeling (COMAP), 2025</p>
-  <p>Second Prize, National English Competition for College Students, 2025 · CET-4: 632; CET-6: 599</p>
+  <p>Meritorious Winner, Mathematical Contest in Modeling (COMAP), 2025 &nbsp;·&nbsp; Second Prize, National English Competition for College Students, 2025</p>
+  <p><strong>Languages:</strong> Mandarin (Native), English (Fluent; all-English Sino-US dual-degree curriculum)</p>
 </section>
 </body>
 </html>
